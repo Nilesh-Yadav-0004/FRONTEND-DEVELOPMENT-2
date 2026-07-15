@@ -1,0 +1,3 @@
+Task of the day
+
+(1) Create it in a navbar jsx format 
